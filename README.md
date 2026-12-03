@@ -122,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1254-number-of-closed-islands/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Binary Search
@@ -245,6 +246,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1254-number-of-closed-islands/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -263,6 +265,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Shortest Path
@@ -324,4 +327,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1201-ugly-number-iii/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
