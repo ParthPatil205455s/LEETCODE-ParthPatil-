@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2256-minimum-average-difference/) | Medium |
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0678-valid-parenthesis-string](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -60,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1254-number-of-closed-islands](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1254-number-of-closed-islands/) | Medium |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3665-twisted-mirror-path-count/) | Medium |
