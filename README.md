@@ -16,6 +16,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -100,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -376,6 +378,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Eulerian Circuit
