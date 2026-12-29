@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3331-find-subtree-sizes-after-changes](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -66,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -248,6 +250,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0672-bulb-switcher-ii](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Binary Indexed Tree
@@ -328,6 +331,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Shortest Path
 | Problem Name | Difficulty |
@@ -396,6 +400,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -438,4 +443,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/0319-bulb-switcher/) | Medium |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
