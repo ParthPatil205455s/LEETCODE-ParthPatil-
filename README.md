@@ -332,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
