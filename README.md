@@ -108,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -237,6 +238,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/ParthPatil205455s/LEETCODE-ParthPatil-/tree/main/2295-replace-elements-in-an-array/) | Medium |
